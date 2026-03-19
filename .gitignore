@@ -1,0 +1,20 @@
+# Entorno virtual 
+venv/
+env/
+ENV/
+
+# Python cache 
+__pycache__/
+*.pyc
+
+# Datos de entrenamiento y fotos 
+capturas/
+fotos_usuarios/
+
+# Configuraciones de VS Code
+.vscode/
+VisualCode/
+
+# Archivos de base de datos 
+*.log
+*.sql
